@@ -4,7 +4,7 @@ My Java learning journey 🚀
 
 ---
 
-## 学习路线（v3 · 2026.09.30 修订）
+## 学习路线（v3 · 2026.09.30 制定，2026.12.14 更新进度）
 
 - **起始日**：2026.09.17
 - **目标**：2027 年 3 月开始投递 Java 后端实习
@@ -19,8 +19,8 @@ My Java learning journey 🚀
 javase/                 第一阶段 JavaSE（week00 – week08）
   week00-setup/ … week07-map-stream-exception/
   finale/                收尾期（11.6 – 11.8，3 天，**不计入周号**）
-javaweb/                第二阶段 JavaWeb（week08–11，11.9 开始，自然周）
-spring/                 第三阶段 Spring Boot + 项目（尚未开始，week12–21）
+javaweb/                第二阶段 JavaWeb（week08–17，11.9 – 2027.1.17，自然周）
+spring/                 第三阶段 Spring Boot + 项目（尚未开始，week19 起）
 course-catalog/         四套课分集目录与每集时长（跨阶段共用）
 PLAN.md                 每日/每周计划
 ```
@@ -40,7 +40,7 @@ PLAN.md                 每日/每周计划
 | week05 | ArrayList + 游戏项目（P146–149 当时未跟，已补） | ✅ |
 | week06 | 集合进阶（Collection/List/Set）、泛型、lambda | ✅（Map/Stream/异常顺延 week07） |
 | week07 | Map/HashMap、Stream、异常、时间类、BigInteger + 周复盘 | ✅ **收官**（视频全清，力扣 5/5，掘金第 6 篇） |
-| 收尾期 | JavaSE 总复习与模拟面试 → **11.8 完结**（`javase/finale/`，不计入周号） | 进行中 |
+| 收尾期 | JavaSE 总复习与模拟面试 → **11.8 完结**（`javase/finale/`，不计入周号） | ✅ |
 
 > ✅ 欠账已清零：**P146–149（Math / System + Object / 包装类 / BigInteger-BigDecimal）**——week05 存档未跟，week07（11.3–11.4）按主线第 14 章补完
 > 📅 **11.9 起进入 JavaWeb，学习周切换为自然周（周一–周日）**
@@ -51,25 +51,29 @@ PLAN.md                 每日/每周计划
 
 ---
 
-### 第二阶段：JavaWeb（week08–11，11.9 – 12 月上旬）
+### 第二阶段：JavaWeb（week08–17，11.9 – 2027.1.17）
 
 > 📺 全网首发 AI+JavaWeb 开发入门 · Tlias 教学管理系统项目实战（BV1yGydYEE3H）
 > **200 集，约 75h58m**；目录见 [course-catalog/javaweb-BV1yGydYEE3H.md](course-catalog/javaweb-BV1yGydYEE3H.md)
+> ⚠️ 原计划 week08–11 完结，因 11.27–12.13 身体原因停学 17 天（只学 2 天），顺延至 week17
 
-| 周 | 内容 |
-|---|---|
-| week08 | 前端基础（P1–30，1.25 倍速）+ Maven/单元测试（P31–39）+ SpringBootWeb 入门（P40–49）⭐ |
-| week09 | MySQL + JDBC + MyBatis + 部门管理 + 多表查询（P50–92） |
-| week10 | 员工管理 + 事务 + 文件上传 + 登录认证（P93–132） |
-| week11 | AOP + 原理篇 + Maven高级 + Vue工程化 + **Tlias 案例（P160–181，核心）** |
-| 后置 | Linux + Docker（P182–199，7h34m）→ 12 月上旬或实习前 |
+| 周 | 计划内容 | 实际 | 状态 |
+|---|---|---|---|
+| ~~week08~~ | 前端基础 P1–30 + Maven/单元测试 P31–39 + SpringBootWeb P40–49 | P1–39 | ✅ |
+| ~~week09~~ | MySQL + JDBC + MyBatis + 部门管理 + 多表（P50–92） | P50–79 | ✅ |
+| ~~week10~~ | 员工管理 + 事务 + 文件上传 + 登录认证（P93–132） | P80–92 | ⚠️ 部分（11.27 起停学） |
+| ~~week11~~ | AOP + 原理篇 + Maven高级 + Vue工程化 + **Tlias 案例** | P93 | ⚠️ 仅 1 天 |
+| ~~week12~~ | 员工管理分页 P94–100 | 0 集 | ❌ 全休息（四级） |
+| **week13** | P94–114 分页 + 事务 + 文件上传 + 员工删改 | P94–98 | 进行中 |
+| week14–17 | 异常/统计 + 登录认证 + AOP + 原理篇 + Maven高级 + ElementPlus + Tlias 案例（P115–181） | — | 待进行 |
+| 后置 | Linux + Docker（P182–199，7h34m）→ 实习前 | — | 未开始 |
 
 - MySQL：依托学校课程同步跟学
 - OS / 网络理论：面试前 1 周突击
 
 ---
 
-### 第三阶段：Spring Boot + 项目实战（week12–21，12 月 – 2027 年 2 月中）
+### 第三阶段：Spring Boot + 项目实战（week19 起，2027.1 下旬 – 3 月）
 
 > 开课前约 3 天集中补：多线程（下部 P135–167）、IO 流（P74–134 精选）、反射（P191–197）
 
