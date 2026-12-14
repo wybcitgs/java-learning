@@ -225,7 +225,6 @@ List<Emp> list(EmpQueryParam empQueryParam);
 
 ## 明天计划（12.15 周二 · week13 Day02）
 
-- [ ] **启动动作**：IDEA 启动 tlias → Apifox 验证 `/emps` 条件分页（5min）
 - [ ] **P99** 员工管理-新增员工-保存员工基本信息（30:16）
 - [ ] **P100** 员工管理-新增员工-批量保存员工工作经历（32:25）
 - [ ] 力扣 1 题（week13 配额 1/5）
